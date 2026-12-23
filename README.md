@@ -19,7 +19,7 @@ I learn by breaking and building things.
 
 ### `$ cat languages.txt`
 
-🇧🇷 Portuguese (native) · 🇺🇸 English (fluent)
+🇧🇷 Portuguese (native) · 🇺🇸 English (fluent) · 🇪🇸 Spanish (intermediate)
 
 ### `$ cat curiosities.txt`
 
@@ -28,8 +28,10 @@ I learn by breaking and building things.
 
 ### `$ cat goal.txt`
 
-What happens between typing a command and seeing the result? Questions like that drive me. My goal is to become an engineer who understands systems from the inside and builds secure, useful software with that knowledge.
+What happens between typing a command and seeing the result? 
+Questions like that drive me. My goal is to become an engineer who understands 
+systems from the inside and builds secure, useful software with that knowledge.
 
 ### `$ echo $CONTACT`
 
-[Email:clarapastana@proton.me](mailto:clarapastana@proton.me) · [LinkedIn](https://www.linkedin.com/in/clarapastana)
+Email:[clarapastana@proton.me](mailto:clarapastana@proton.me) · [LinkedIn](https://www.linkedin.com/in/clarapastana)
