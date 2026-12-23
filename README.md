@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name]
+# Hi, I'm Clara!
 
 Future **Computer Science** student in Brazil.  
 I learn by breaking and building things.
