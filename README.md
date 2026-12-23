@@ -1,31 +1,26 @@
-# [your-name]@ime-usp:~$
+# Hi, I'm [Your Name]
 
-```sh
-$ whoami
-Incoming Computer Science student in Brazil. I learn by breaking and building things.
+Future **Computer Science** student in Brazil.  
+I learn by breaking and building things.
 
-$ ls projects/
-mini-shell/     # my own shell in C (in progress)
-neural-net/     # a small neural network, plus Titanic ML
-security-lab/   # Kali + Metasploitable 2 in VirtualBox
-ble-explore/    # poking at my air conditioner over Bluetooth
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C_(learning)-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
-$ cat stack.txt
-C++ · C (learning) · Linux · WSL · VirtualBox
+---
 
-$ cat now.txt
-Operating systems, security basics and machine learning
+### `$ ls projects/`
 
-$ cat goal.txt
-Become the kind of engineer big tech wants to hire
+| Project | What it is |
+|---|---|
+| 🟢 **mini-shell** | My own shell in C (in progress) |
+| 🟣 **neural-net** | A small neural network, plus Titanic ML |
 
-$ echo $CONTACT
-[your email] · [your LinkedIn]
-```
+### `$ cat goal.txt`
 
-<a href="https://heatmap.shymike.dev?id=27137&labels=true&standalone=true" title="Click to view detailed data for each day!">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.shymike.dev?id=27137&labels=true&theme=dark">
-        <img alt="Hackatime activity heatmap" src="https://heatmap.shymike.dev?id=27137&labels=true&theme=light">
-    </picture>
-</a>
+What happens between typing a command and seeing the result? Questions like that drive me. My goal is to become an engineer who understands systems from the inside and builds secure, useful software with that knowledge.
+
+### `$ echo $CONTACT`
+
+[Email](mailto:clarapastana@proton.me) · [LinkedIn](https://www.linkedin.com/in/clarapastana)
