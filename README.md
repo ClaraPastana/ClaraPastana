@@ -15,7 +15,7 @@ I learn by breaking and building things.
 | Project | What it is |
 |---|---|
 | 🟢 **mini-shell** | My own shell in C (in progress) |
-| 🟣 **neural-net** | A small neural network, plus Titanic ML |
+| 🟣 **neural-net** | A small neural network |
 
 ### `$ cat languages.txt`
 
