@@ -34,4 +34,4 @@ systems from the inside and builds secure, useful software with that knowledge.
 
 ### `$ echo $CONTACT`
 
-Email:[clarapastana@proton.me](mailto:clarapastana@proton.me) · [LinkedIn](https://www.linkedin.com/in/clarapastana)
+Email: [clarapastana@proton.me](mailto:clarapastana@proton.me) · [LinkedIn](https://www.linkedin.com/in/clarapastana)
