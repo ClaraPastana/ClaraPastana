@@ -32,6 +32,15 @@ What happens between typing a command and seeing the result?
 Questions like that drive me. My goal is to become an engineer who understands 
 systems from the inside and builds secure, useful software with that knowledge.
 
+### `$ cat coding-time.txt`
+
+<a href="https://heatmap.shymike.dev?id=27137&standalone=true" title="Click to view detailed data for each day!">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.shymike.dev?id=27137&theme=dark">
+        <img alt="Hackatime activity heatmap" src="https://heatmap.shymike.dev?id=27137&theme=light">
+    </picture>
+</a>
+
 ### `$ echo $CONTACT`
 
 Email: [clarapastana@proton.me](mailto:clarapastana@proton.me) · [LinkedIn](https://www.linkedin.com/in/clarapastana)
